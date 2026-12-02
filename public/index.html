@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.svg" />
+    <link rel="stylesheet" href="/styles.css" />
+    <title>JavaScript Image Editor | Muzekit starter</title>
+  </head>
+  <body>
+    <!-- Your app around the editor. The links are placeholders; the editor
+         fills whatever box you give it. -->
+    <header class="topbar">
+      <a class="brand" href="#">
+        <span class="logo" aria-hidden="true"></span>
+        Your app
+      </a>
+      <nav class="tabs" aria-label="Main">
+        <a href="#">Home</a>
+        <a href="#" aria-current="page">Designs</a>
+        <a href="#">Brand kit</a>
+        <a href="#">Uploads</a>
+      </nav>
+      <div class="top-actions">
+        <button type="button" class="icon-button" aria-label="Search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3" /></svg>
+        </button>
+        <button type="button" class="icon-button" aria-label="Help">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01" /></svg>
+        </button>
+        <span class="avatar" aria-hidden="true">DU</span>
+      </div>
+    </header>
+
+    <div class="docbar">
+      <div class="doc-title">
+        <a href="#">Designs</a>
+        <span class="slash">/</span>
+        <span aria-current="page">New design</span>
+        <span id="save-status" class="status">Draft</span>
+      </div>
+      <div class="doc-actions">
+        <button type="button" id="open-templates" class="button">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 9h18M9 21V9" /></svg>
+          Templates
+        </button>
+        <a href="#" class="button primary">Share</a>
+      </div>
+    </div>
+
+    <main class="workspace">
+      <div id="muzekit-editor"></div>
+    </main>
+
+    <!-- The Muzekit SDK, then the mount call, then your page's own script. -->
+    <script src="https://editor.muzekit.com/sdk/v1.js"></script>
+    <script src="/muzekit-editor.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>

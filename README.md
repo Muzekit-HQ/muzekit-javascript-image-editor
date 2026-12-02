@@ -191,7 +191,9 @@ Set `MUZEKIT_SECRET_KEY` in your process manager or host: a PM2 ecosystem file, 
 ## More starters
 
 - [React Image Editor](https://github.com/Muzekit-HQ/muzekit-react-image-editor)
-- [Every Muzekit starter](https://github.com/Muzekit-HQ/muzekit-starters): Next.js, Vue, Angular, Laravel, Rails, Django, Go and more.
+- [Angular Image Editor](https://github.com/Muzekit-HQ/muzekit-angular-image-editor)
+- [Next.js Image Editor](https://github.com/Muzekit-HQ/muzekit-nextjs-image-editor)
+- [Every Muzekit starter](https://github.com/Muzekit-HQ/muzekit-starters): Vue, Laravel, Rails, Django, Go and more.
 - [Framework guides](https://muzekit.com/docs/examples) in the Muzekit docs.
 
 ## License
